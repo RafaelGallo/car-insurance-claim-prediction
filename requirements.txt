@@ -135,7 +135,7 @@ slicer==0.0.8
 smmap==5.0.3
 soupsieve==3.0.4
 SQLAlchemy==2.1.6
-sqlparse==0.6.0
+sqlparse==0.6.1
 stack-data==0.6.3
 starlette==1.10.0
 statsmodels==0.15.0
